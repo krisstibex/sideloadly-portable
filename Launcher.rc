@@ -1,0 +1,23 @@
+#include <windows.h>
+
+IDI_ICON1 ICON "resources/app.ico"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEOS 0x40004L
+ FILETYPE 0x1L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "SideloadlyPortable"
+            VALUE "FileDescription", "Sideloadly Portable Launcher"
+            VALUE "FileVersion", "1.0.0.0"
+            VALUE "ProductName", "Sideloadly Portable"
+            VALUE "ProductVersion", "1.0.0.0"
+        END
+    END
+END
